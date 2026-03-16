@@ -24,4 +24,4 @@ git clone https://github.com/code4fukui/mp4player.git
 The list of MP4 files to be played is stored in the `list.json` file.
 
 ## License
-This project is licensed under the MIT License.
+MIT License — see [LICENSE](LICENSE).
