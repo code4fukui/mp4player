@@ -1,26 +1,25 @@
 # mp4player
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A simple HTML5 video player that can play a list of MP4 files.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-https://code4fukui.github.io/mp4player/
+**Live demo**: https://code4fukui.github.io/mp4player/
 
-## Features
-- Play a list of MP4 files
-- Select the next video in the list
-- Adjust the playback rate
-- Picture-in-Picture mode
+## Technology Stack
 
-## Usage
-1. Clone the repository:
-```
-git clone https://github.com/code4fukui/mp4player.git
-```
-2. Open the `index.html` file in a web browser.
+**Browser modules (ES imports):**
 
-## Data
-The list of MP4 files to be played is stored in the `list.json` file.
+- [`sleep.js`](https://js.sabae.cc/sleep.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/mp4player/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
